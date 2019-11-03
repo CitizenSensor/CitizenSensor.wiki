@@ -42,9 +42,3 @@ Die Messmethode des CitizenSensor basiert auf elektrochemischer Messung. Im Rahm
 Das CitizenSensor Gerät basiert auf dem Raspberry Pi Mikrocontroller und erweitert ihn um spezielle Messelektronik für elektrochemische Messungen.
 
 Das Design des RasperryPi-HAT ist derart ausgelegt, dass jegliche elektrochemische Messung möglich ist. Das Design unterstützt inbesondere auch Messungen per Zyklovoltammetrie.
-
-----------
-
-Copyright FabLab München e.V. und Fraunhofer EMFT 2019
-
-Diese Dokumentation steht unter der CC BY-SA 4.0 Lizenz.
