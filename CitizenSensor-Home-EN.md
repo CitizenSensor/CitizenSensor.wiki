@@ -1,7 +1,6 @@
-# CitizenSensor Home EN #
+[Deutsche Version dieser Seite](https://github.com/CitizenSensor/CitizenSensor/wiki/CitizenSensor-Home-DE)
 
-
-## Overview ##
+# Overview #
 
 CitizenSensor is a device for measuring nitrate in soil. The CitizenSensor device is OpenSource and can be built by citizen scientists themselves. The CitizenSensor device enables hobby gardeners and other interested citizens to measure nitrate in a way that was previously only possible in the laboratory.
 
@@ -23,7 +22,7 @@ Software that interactively guides the user through the steps of nitrate measure
 
 - **Dokumentation**: Documentation for the CitizenSensor project, as well as instructions for nitrate measurement in the soil.
 
-## Project ##
+# Project #
 
 The CitizenSensor project is a cooperation of Fraunhofer EMFT (Facility for Microsystems and Solid State Technologies) and FabLab Munich.
 The project was funded in 2018/2019 by the BMBF (Federal Ministry of Education and Research).
@@ -34,7 +33,7 @@ The project had two objectives:
 
 2. Development of an OpenSource device for the electro-chemical measurement of nitrate in soil.
 
-## Technology ##
+# Technology #
 
 The measuring method of the CitizenSensor is based on electro-chemical measurement. Within the scope of the project, the technical basics for electro-chemical measurement were developed.
 
