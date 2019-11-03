@@ -5,7 +5,7 @@
 
 CitizenSensor ist ein Gerät zur Messung von Nitrat im Boden. Das CitizenSensor Gerät ist OpenSource und kann von Bürgerwissenschaftlern selbst nachgebaut werden. Das CitizenSensor Gerät ermöglicht Hobbygärtnern und anderen interessierten Bürgern eine Messung von Nitrat, wie sie in dieser Genaugikeit bislang nur im Labor möglich war.
 
-![CitizenSensor Gerät](https://raw.githubusercontent.com/wiki/CitizenSensor/CitizenSensor/images/cs.jpg)
+![CitizenSensor Nitrate Measurement System](https://github.com/CitizenSensor/CitizenSensor/wiki/images/cs.jpg?raw=true)
 
 Das Projekt CitizenSensor besteht aus folgenden 
 Komponenten:
