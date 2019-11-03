@@ -4,7 +4,7 @@
 
 CitizenSensor is a device for measuring nitrate in soil. The CitizenSensor device is OpenSource and can be built by citizen scientists themselves. The CitizenSensor device enables hobby gardeners and other interested citizens to measure nitrate in a way that was previously only possible in the laboratory.
 
-![CitizenSensor device](https://raw.githubusercontent.com/wiki/CitizenSensor/CitizenSensor/images/cs.jpg)
+![CitizenSensor Nitrate Measurement System](https://github.com/CitizenSensor/CitizenSensor/wiki/images/cs.jpg?raw=true)
 
 The CitizenSensor project consists of the following components:
 
