@@ -1,5 +1,5 @@
 Überblick
-* [CitizenSensor Überblick](https://github.com/CitizenSensor/CitizenSensor/wiki/Home-DE.md) 
+* [CitizenSensor Überblick](https://github.com/CitizenSensor/CitizenSensor/wiki/Home-DE) 
 
 Dokumentation
 * [CitizenSensor Bedienung](https://github.com/CitizenSensor/CitizenSensor/blob/master/Wiki/CS_Usage-DE.md)
